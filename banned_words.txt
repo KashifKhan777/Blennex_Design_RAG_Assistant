@@ -1,5 +1,0 @@
-password
-api_key
-secret_key
-private_key
-credit_card
